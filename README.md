@@ -28,7 +28,3 @@ Open `http://localhost:8000`.
 ## What it demonstrates
 
 A complete restaurant landing page with plain HTML and CSS, self-hosted fonts and a responsive layout.
-
-## Note
-
-Some placeholder copy from the original design is still in the page (the paragraph under "Additional Info" explaining what a reservation page would show). It should either be replaced with real text or removed.
